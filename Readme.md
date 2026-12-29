@@ -62,6 +62,11 @@ Send the **full machine code** to MiniAiLive. You will receive a license key in
 the form `MAI1.…`. Please send the machine code exactly as shown — it is
 case-sensitive.
 
+<p align="center">
+<a target="_blank" href="https://t.me/assam38"><img src="https://img.shields.io/badge/telegram-@MiniAiLive-blue.svg?logo=telegram" alt="www.miniai.live"></a>&emsp;
+<a target="_blank" href="https://wa.me/+19162702374"><img src="https://img.shields.io/badge/whatsapp-MiniAiLive-blue.svg?logo=whatsapp" alt="www.miniai.live"></a>&emsp;
+</p>
+
 ### Step 3 — Activate the license
 
 You can activate in any of these ways:
