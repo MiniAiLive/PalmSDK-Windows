@@ -1,0 +1,10 @@
+# After MiniAiLive sends your license key (bound to THIS machine's machine code):
+#   1. Replace the last line with your real MAI1.… key (one line) and save as license.txt.
+#   2. Restart the server, or activate it while running:
+#        curl -X POST http://127.0.0.1:9731/api/activate --data-binary @license.txt
+#      (Windows default port is 9732.)
+#
+# Get the machine code first: start the server without a key, then GET /api/machine_code,
+# and send the MAIMC.… string to your MiniAiLive contact.
+# This placeholder is ignored on purpose.
+MAI1.PASTE_YOUR_LICENSE_KEY_HERE
